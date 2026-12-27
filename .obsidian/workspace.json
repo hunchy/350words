@@ -27,12 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "archetypes/350w-template.md",
+                "file": "content/posts/Hello.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "350w-template"
+              "title": "Hello"
             }
           }
         ],
@@ -182,12 +185,12 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -205,11 +208,12 @@
     "content/posts/Untitled.md",
     "archetypes/350w-template.md",
     "content/posts/2026-09-29 Business strategy 101.md",
+    "content/posts/2026-12-19 What has to happen.md",
+    "content/posts/Hello.md",
     "public/posts/2026-09-29-business-strategy-101/index.html",
     "public/posts/2026-09-29-business-strategy-101",
     "content/posts/Boring posts.md",
     "content/posts/How I use AI.md",
-    "content/posts/Hello.md",
     "public/posts/boring-posts/index.html",
     "public/posts/boring-posts",
     "content/posts/You just don't know.md",
