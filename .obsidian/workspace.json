@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/Hello.md",
+                "file": "content/posts/2026-12-19 What has to happen.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Hello"
+              "title": "2026-12-19 What has to happen"
             }
           }
         ],
@@ -205,11 +205,11 @@
   },
   "active": "1996b19dadd5c43e",
   "lastOpenFiles": [
+    "content/posts/Hello.md",
     "content/posts/Untitled.md",
     "archetypes/350w-template.md",
     "content/posts/2026-09-29 Business strategy 101.md",
     "content/posts/2026-12-19 What has to happen.md",
-    "content/posts/Hello.md",
     "public/posts/2026-09-29-business-strategy-101/index.html",
     "public/posts/2026-09-29-business-strategy-101",
     "content/posts/Boring posts.md",

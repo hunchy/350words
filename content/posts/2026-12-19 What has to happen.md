@@ -1,5 +1,5 @@
 +++
-date = "YYYY-MM-DD"
+date = "{{date}} {{time}}"
 draft = "false"
 title = ""
 summary = ""
