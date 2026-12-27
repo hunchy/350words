@@ -3,7 +3,7 @@ date = "2026-09-21"
 pubdate = "2026-09-21"
 draft = "false"
 title = "The techs are not impressed"
-summary = "I wanted to prove to myself that I could get all this technology to mesh and surprisingly, it worked. "
+summary = "I wanted to prove to myself that I could get all this technology to mesh and surprisingly, it worked."
 description = ""
 +++
 
@@ -25,8 +25,8 @@ It's fast, too. Google's PageSpeed tool ranks it 100/100.
 
 ## Here's how it works
 
-1. I think of a topic, or stumble across something interesting, and I write about it in Obsidian.
-2. I adjust the Obsidian YAML to show excerpts, published date, title, etc.
+1. I think of a topic, or stumble across something interesting, and I write about it in Obsidian or IaWriter.
+2. I adjust the YAML to show excerpts, published date, title, etc.
 3. The first batch file fires it up instantly on my PC so I check it all out.
 4. All good? The second batch file writes it to Github.
 5. 30 seconds later, the post is live.
