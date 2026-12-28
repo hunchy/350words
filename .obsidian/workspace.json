@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/Hello.md",
+                "file": "content/posts/2026-09-29 Business strategy 101.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Hello"
+              "title": "2026-09-29 Business strategy 101"
             }
           }
         ],
@@ -205,6 +205,8 @@
   },
   "active": "1996b19dadd5c43e",
   "lastOpenFiles": [
+    "public/random-posts.9e699b4b75c147a8441b48b21e4a7130c327f562b8807de2533db8f9fa5cf175.json",
+    "content/posts/Hello.md",
     "content/posts/You just don't know.md",
     "public/index.xml",
     "public/index.html",
@@ -229,7 +231,6 @@
     "file:C:/Users/mwdow/Downloads/README.md",
     "file:C:/Users/mwdow/Documents/Hugo-TBS/example/README.md",
     "file:C:/Users/mwdow/Downloads/TBS-Paige-customisation/INSTALL.md",
-    "content/posts/Hello.md",
     "content/posts/Untitled.md",
     "content/posts/2026-09-29 Business strategy 101.md",
     "content/posts/Boring posts.md",
