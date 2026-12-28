@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "archetypes/350w-template.md",
+                "file": "content/posts/2026-12-19 What has to happen.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "350w-template"
+              "title": "2026-12-19 What has to happen"
             }
           }
         ],
@@ -205,6 +205,7 @@
   },
   "active": "1996b19dadd5c43e",
   "lastOpenFiles": [
+    "archetypes/350w-template.md",
     "content/posts/2026-12-19 What has to happen.md",
     "public/random-posts.b3bf7ed5627a5b0861b906f7e937ff58b16d642e08b64184d8b9df907271377b.json",
     "file:C:/Users/mwdow/Downloads/README.md",
@@ -212,7 +213,6 @@
     "file:C:/Users/mwdow/Downloads/TBS-Paige-customisation/INSTALL.md",
     "content/posts/Hello.md",
     "content/posts/Untitled.md",
-    "archetypes/350w-template.md",
     "content/posts/2026-09-29 Business strategy 101.md",
     "public/posts/2026-09-29-business-strategy-101/index.html",
     "public/posts/2026-09-29-business-strategy-101",
