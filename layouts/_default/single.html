@@ -1,0 +1,10 @@
+{{ define "main" }}
+  {{ if eq .Section "posts" }}
+    {{ partial "350-post.html" . }}
+  {{ else }}
+    <article class="article">
+      <header class="article-header"><h1>{{ .Title }}</h1></header>
+      <div class="article-body">{{ .Content }}</div>
+    </article>
+  {{ end }}
+{{ end }}

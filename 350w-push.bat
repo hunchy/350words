@@ -30,6 +30,8 @@ if errorlevel 1 goto failed
 
 rem Skip an empty commit, but still push any existing local commits.
 
+hugo
+if errorlevel 1 goto failed
 git add -A
 if errorlevel 1 goto failed
 git diff --quiet

@@ -1,0 +1,22 @@
+{{ define "main" }}
+  {{ $posts := where site.RegularPages.ByDate.Reverse "Section" "posts" }}
+  {{ with $posts }}
+    {{ with index . 0 }}
+      {{ partial "350-post.html" . }}
+      <p class="permalink"><a href="{{ .RelPermalink }}">Permalink</a></p>
+    {{ end }}
+    {{ $earlier := after 1 . | first 5 }}
+    {{ with $earlier }}
+      <section class="earlier" aria-labelledby="earlier-title">
+        <h2 id="earlier-title">Earlier writing</h2>
+        <ul class="post-index">
+          {{ range . }}{{ partial "350-index-row.html" . }}{{ end }}
+        </ul>
+        <p class="archive-link"><a href="{{ "posts/" | relURL }}">View the archive →</a></p>
+      </section>
+    {{ end }}
+  {{ else }}
+    <h1>350 Words</h1>
+    <p>No articles yet.</p>
+  {{ end }}
+{{ end }}

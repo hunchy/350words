@@ -1,0 +1,13 @@
+{{ $posts := where site.RegularPages.ByDate.Reverse "Section" "posts" }}
+{{ $urls := slice }}
+{{ range $posts }}{{ $urls = $urls | append .RelPermalink }}{{ end }}
+{{ $current := .RelPermalink }}
+{{ if .IsHome }}{{ with $posts }}{{ $current = (index . 0).RelPermalink }}{{ end }}{{ end }}
+<footer class="site-footer">
+  <a href="{{ "posts/" | relURL }}">Archive</a>
+  {{ if gt (len $urls) 1 }}
+    {{ $index := resources.FromString "random-posts.json" ($urls | jsonify) | fingerprint }}
+    <a href="{{ "posts/" | relURL }}" data-random-index="{{ $index.RelPermalink }}" data-current-post="{{ $current }}" hidden>Random article</a>
+  {{ end }}
+  {{ with site.Home.OutputFormats.Get "RSS" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+</footer>

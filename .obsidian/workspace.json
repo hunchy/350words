@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/2026-12-19 What has to happen.md",
+                "file": "archetypes/350w-template.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-19 What has to happen"
+              "title": "350w-template"
             }
           }
         ],
@@ -205,11 +205,15 @@
   },
   "active": "1996b19dadd5c43e",
   "lastOpenFiles": [
+    "content/posts/2026-12-19 What has to happen.md",
+    "public/random-posts.b3bf7ed5627a5b0861b906f7e937ff58b16d642e08b64184d8b9df907271377b.json",
+    "file:C:/Users/mwdow/Downloads/README.md",
+    "file:C:/Users/mwdow/Documents/Hugo-TBS/example/README.md",
+    "file:C:/Users/mwdow/Downloads/TBS-Paige-customisation/INSTALL.md",
     "content/posts/Hello.md",
     "content/posts/Untitled.md",
     "archetypes/350w-template.md",
     "content/posts/2026-09-29 Business strategy 101.md",
-    "content/posts/2026-12-19 What has to happen.md",
     "public/posts/2026-09-29-business-strategy-101/index.html",
     "public/posts/2026-09-29-business-strategy-101",
     "content/posts/Boring posts.md",
@@ -228,7 +232,6 @@
     "public/posts/i-nearly-got-scammed-today/index.html",
     "public/posts/i-nearly-got-scammed-today",
     "public/posts/the-techs-are-impressed/index.html",
-    "public/posts/the-techs-are-impressed",
     "content/_index.md",
     "350w-template.md",
     "default.md",

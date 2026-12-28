@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <section class="archive">
+    <h1>{{ if and .IsSection (eq .Section "posts") }}Archive{{ else }}{{ .Title }}{{ end }}</h1>
+    {{ with .Content }}<div class="article-body">{{ . }}</div>{{ end }}
+    {{ with .RegularPages.ByDate.Reverse }}
+      {{ range .GroupByDate "2006" "desc" }}
+        <section class="archive-year" aria-labelledby="year-{{ .Key }}">
+          <h2 id="year-{{ .Key }}">{{ .Key }}</h2>
+          <ul class="post-index">{{ range .Pages }}{{ partial "350-index-row.html" . }}{{ end }}</ul>
+        </section>
+      {{ end }}
+    {{ else }}
+      {{ with .Pages }}
+        <ul class="plain-list">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+      {{ else }}
+        <p>Nothing here yet.</p>
+      {{ end }}
+    {{ end }}
+  </section>
+{{ end }}

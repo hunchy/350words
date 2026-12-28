@@ -1,0 +1,10 @@
+<article class="article">
+  <header class="article-header">
+    <p class="article-meta">
+      {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "2 January 2006" }}</time><span aria-hidden="true"> · </span>{{ end }}
+      {{ .WordCount }} {{ if eq .WordCount 1 }}word{{ else }}words{{ end }}
+    </p>
+    <h1 class="article-title">{{ .Params.pageTitle | default .Title }}</h1>
+  </header>
+  <div class="article-body">{{ .Content }}</div>
+</article>
