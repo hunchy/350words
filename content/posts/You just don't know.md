@@ -18,7 +18,7 @@ He was in his own private world of pain and no one wanted to join him there. Oth
 
 This is the thing. We now live in a world where we know psychoses and mental health are real, not imaginary. I use the word 'crazy' above but I'm not sure now that's remotely appropriate. 
 
-Whatever brough it on - drugs, trauma, booze, a medical issue - doesn't matter. CG is in a place that's not 'normal' by our standards and dealing with it in the only way he knows.
+Whatever brought it on - drugs, trauma, booze, a medical issue - doesn't matter. CG is in a place that's not 'normal' by our standards and dealing with it in the only way he knows.
 
 None of us live his life or walk in his shoes. We can't know how he perceives things, that perception is his alone.
 
