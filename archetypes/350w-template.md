@@ -1,8 +1,6 @@
 ---
 title:
-summary:
-description:
-date: '"{{date}} {{time}}"'
-pubdate:
 draft: true
+date: '"{{date}} {{time}}"'
+summary:
 ---

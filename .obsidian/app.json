@@ -1,4 +1,5 @@
 {
   "showInlineTitle": true,
-  "showLineNumber": true
+  "showLineNumber": true,
+  "promptDelete": false
 }

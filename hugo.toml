@@ -18,8 +18,8 @@ pageRef = "/about"
 weight = 30
 
 [params]
-description = "Or more. Or less. Whatever."
-tagline = "Strong opinions lightly held."
+description = "Strong opinions. Lightly held."
+tagline = "Or more. Or less. Whatever."
 mainSections = ["posts"]
 
 [params.assets]

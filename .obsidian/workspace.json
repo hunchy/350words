@@ -25,17 +25,12 @@
             "id": "1996b19dadd5c43e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "content/posts/2026-12-19 What has to happen.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "public/apple-touch-icon.png"
               },
-              "icon": "lucide-file",
-              "title": "2026-12-19 What has to happen"
+              "icon": "lucide-image",
+              "title": "apple-touch-icon"
             }
           }
         ],
@@ -205,7 +200,11 @@
   },
   "active": "1996b19dadd5c43e",
   "lastOpenFiles": [
+    "public/book.png",
+    "public/apple-touch-icon.png",
     "archetypes/350w-template.md",
+    "INSTALL.md",
+    "archetypes/+++.md",
     "content/posts/2026-12-19 What has to happen.md",
     "public/random-posts.b3bf7ed5627a5b0861b906f7e937ff58b16d642e08b64184d8b9df907271377b.json",
     "file:C:/Users/mwdow/Downloads/README.md",
@@ -235,7 +234,6 @@
     "content/_index.md",
     "350w-template.md",
     "default.md",
-    "public/book.png",
     "static/book.png"
   ]
 }
