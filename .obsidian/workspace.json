@@ -4,42 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "cc92980870eb1dd0",
+        "id": "575698b7901b70aa",
         "type": "tabs",
         "children": [
           {
-            "id": "ff78c01d0bb2b2be",
+            "id": "c2d1eb6733a5321a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/posts/The techs are impressed.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "The techs are impressed"
-            }
-          },
-          {
-            "id": "1996b19dadd5c43e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/posts/2026-09-29 Business strategy 101.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "2026-09-29 Business strategy 101"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -203,47 +181,50 @@
       "bases:Create new base": false
     }
   },
-  "active": "1996b19dadd5c43e",
+  "active": "c2d1eb6733a5321a",
   "lastOpenFiles": [
-    "public/random-posts.9e699b4b75c147a8441b48b21e4a7130c327f562b8807de2533db8f9fa5cf175.json",
-    "content/posts/Hello.md",
-    "content/posts/You just don't know.md",
-    "public/index.xml",
-    "public/index.html",
-    "public/404.html",
+    "content/posts/2026-09-29 business-strategy-101.md",
+    "content/posts/2026-09-28 boring-posts.md",
+    "content/posts/2026-09-25 i-nearly-got-scammed-today.md",
+    "content/posts/2026-09-21 the-techs-are-not-impressed.md",
+    "content/posts/2026-09-19 you-just-dont-know.md",
+    "content/posts/2026-09-29 Business strategy 101.md",
+    "public/posts/2026-09-18-hello/index.html",
+    "public/posts/2026-09-18-hello",
+    "public/random-posts.3d7416a04f48ea452051c2eaf46b2e1885fa32a2a8aae9d4c082867a48f36b4d.json",
+    "content/posts/2026-09-18 hello.md",
+    "public/posts/2026-09-21-the-techs-are-not-impressed/index.html",
+    "public/posts/2026-09-21-the-techs-are-not-impressed",
+    "public/posts/2026-09-19-you-just-dont-know/index.html",
+    "public/posts/2026-09-19-you-just-dont-know",
+    "public/random-posts.682357c218619676a6e2322fb047cff4f13f715aa9b6a2abd231bc79bebf7711.json",
+    "public/random-posts.d319f3604aeb28a69701e4cde7ad91af662aedd440da75348077c9c66fc8e8f2.json",
+    "public/posts/2026-09-28-boring-posts/index.html",
+    "content/posts/2026-09-20 how-i-use-ai.md",
+    "content/posts/the-person-behind-the-counter.md",
+    "content/posts/not-on-my-list.md",
+    "content/posts/getting-it-back.md",
+    "content/posts/a-useful-difficulty.md",
+    "content/posts/whose-idea-was-that.md",
+    "content/posts/waiting-for-a-lift.md",
+    "content/posts/two-good-answers.md",
+    "content/posts/the-unicycle-club.md",
+    "content/posts/the-queue.md",
+    "content/posts/the-questions-in-the-search-box.md",
+    "content/posts/the-post-mortem.md",
+    "content/posts/the-picture-against-the-wall.md",
+    "content/posts/the-cheap-printer.md",
+    "content/posts/six-point-type.md",
+    "content/posts/playing-a-different-game.md",
+    "content/posts/one-star.md",
+    "content/posts/nobodys-looking.md",
+    "content/posts/hold-the-ladder.md",
     "public/apple-touch-icon.png",
-    "public/favicon.ico",
     "public/icon-192.png",
     "public/icon-512.png",
     "public/img/open-graph-logo_hu_43d0677bb4b0fe0c.png",
     "public/img/external-link.svg",
-    "public/img",
-    "public/tags/index.xml",
-    "public/tags/index.html",
-    "public/tags",
-    "public/posts/you-just-dont-know/index.html",
-    "public/posts/the-techs-are-impressed/index.html",
     "public/book.png",
-    "archetypes/350w-template.md",
-    "INSTALL.md",
-    "archetypes/+++.md",
-    "content/posts/2026-12-19 What has to happen.md",
-    "file:C:/Users/mwdow/Downloads/README.md",
-    "file:C:/Users/mwdow/Documents/Hugo-TBS/example/README.md",
-    "file:C:/Users/mwdow/Downloads/TBS-Paige-customisation/INSTALL.md",
-    "content/posts/Untitled.md",
-    "content/posts/2026-09-29 Business strategy 101.md",
-    "content/posts/Boring posts.md",
-    "content/posts/How I use AI.md",
-    "content/posts/Untitled 1.md",
-    "2026-09-25.md",
-    "content/posts/test-post.md",
-    "archetypes/default.md",
-    "content/posts/The techs are impressed.md",
-    "content/posts/I nearly got scammed today.md",
-    "content/_index.md",
-    "350w-template.md",
-    "default.md",
     "static/book.png"
   ]
 }

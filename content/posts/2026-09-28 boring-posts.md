@@ -1,5 +1,5 @@
 ---
-title: Boring posts
+title: Boring Posts
 summary: A boring post tells me something. An interesting post makes something happen in my head.
 description:
 date: 2026-09-28T01:00:00

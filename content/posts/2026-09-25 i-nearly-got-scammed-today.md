@@ -2,7 +2,7 @@
 date = "2026-09-25"
 pubdate = "2026-09-25"
 draft = "false"
-title = "I nearly got scammed today"
+title = "I Nearly Got Scammed Today"
 summary = "It was credential and payment-data phishing page. Specifically, a sophisticated, reusable booking.com impersonation kit."
 description = ""
 +++

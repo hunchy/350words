@@ -1,5 +1,5 @@
 ---
-title: Business strategy 101
+title: Business Strategy 101
 summary: This is as succinct a description of business strategy as you'll find anywhere. In just 94 words.
 date: 2026-09-29T01:00:00
 draft: false

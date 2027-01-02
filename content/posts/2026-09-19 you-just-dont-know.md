@@ -1,7 +1,7 @@
 +++
 date = "2026-09-19"
 draft = "false"
-title = "You just don't know"
+title = "You Just Don't Know"
 summary = "We can't ever know another person’s reality, can we?."
 description = "A disturbing encounter in a park raises questions about mental illness, fear, judgement and how society responds to people whose reality we cannot know."
 +++
